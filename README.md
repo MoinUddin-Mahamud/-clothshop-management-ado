@@ -114,4 +114,4 @@ This project is licensed under the **MIT License** — free to use, modify and d
 
 ---
 
-<p align="center">Made with ❤️ — One Fashion Cloth Shop Management System</p>
+<p align="center">One Fashion Cloth Shop Management System</p>
