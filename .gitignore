@@ -1,0 +1,47 @@
+# ─── Visual Studio ────────────────────────────────────────────────
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# ─── Build output ─────────────────────────────────────────────────
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# ─── NuGet ────────────────────────────────────────────────────────
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ─── Crystal Reports ──────────────────────────────────────────────
+*.rpt.bak
+
+# ─── OS files ─────────────────────────────────────────────────────
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ─── Sensitive / local config ─────────────────────────────────────
+# Keep App.config in repo BUT never commit connection strings with
+# real passwords. Use App.config.example instead if needed.
+# App.config
+
+# ─── SQL backup / scratch files ───────────────────────────────────
+*.bak
+ClothShop_Sql.sql
+
+# ─── Rider / JetBrains ────────────────────────────────────────────
+.idea/
+*.sln.iml
